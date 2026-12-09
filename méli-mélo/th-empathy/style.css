@@ -104,6 +104,15 @@
 	color: #fff;
 }
 
+/*
+ Might be able to accomplish something similar by adding the purple box first and floating it right -- doesn't work in a display flex
+*/
+@media screen and (max-width: 991px) {
+    .empathy.main-content {
+    order: 1;
+    }
+}
+
 @media screen and (min-width: 992px) {
 	.empathy.quiz-img {
 		width: 100%;
@@ -129,3 +138,4 @@
 		display: none;
 	}
 }
+
